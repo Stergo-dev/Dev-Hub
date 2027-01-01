@@ -1,14 +1,14 @@
 # 🚀 DevLaunch IDP: Enterprise Internal Developer Platform (IDP)
 
 [![GitHub License](https://img.shields.io/github/license/jaiminpanchal2002/DevLaunch-IDP?style=flat-square&color=blue)](LICENSE)
-[![Platform Engineering Year](https://img.shields.io/badge/Platform%20Engineering-2026%20Standard-brightgreen?style=flat-square)](https://github.com/jaiminpanchal2002/DevLaunch-IDP)
+[![Platform Engineering Year](https://img.shields.io/badge/Platform%20Engineering-2026%20Standard-brightgreen?style=flat-square)](https://github.com/Stergo-dev/Dev-Hub)
 [![Docker Ready](https://img.shields.io/badge/Docker-Supported-blue?style=flat-square&logo=docker)](https://www.docker.com/)
 [![Kubernetes Ready](https://img.shields.io/badge/Kubernetes-Kind-blue?style=flat-square&logo=kubernetes)](https://kubernetes.io/)
 
 An advanced, enterprise-grade Internal Developer Platform (IDP) built on **Spotify's Backstage** framework. This platform offers a developer self-service portal that scaffolds, publishes, and deploys a complete microservice stack (Source Code, Dockerfile, GitHub Actions CI, Helm Chart, ArgoCD GitOps Application, and Grafana Dashboards) in one click.
 
 > [!TIP]
-> **Recruiter & Engineering Managers**: Check out our dedicated business-centric deep-dive in the [Case Study](file:///e:/DevLaunch-IDP/docs/case_study.md) to understand the business challenges, solutions, and engineering results of this platform.
+> **Recruiter & Engineering Managers**: Check out our dedicated business-centric deep-dive in the [Case Study](file:///e://docs/case_study.md) to understand the business challenges, solutions, and engineering results of this platform.
 
 ---
 
