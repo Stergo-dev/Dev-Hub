@@ -8,7 +8,7 @@
 An advanced, enterprise-grade Internal Developer Platform (IDP) built on **Spotify's Backstage** framework. This platform offers a developer self-service portal that scaffolds, publishes, and deploys a complete microservice stack (Source Code, Dockerfile, GitHub Actions CI, Helm Chart, ArgoCD GitOps Application, and Grafana Dashboards) in one click.
 
 > [!TIP]
-> **Recruiter & Engineering Managers**: Check out our dedicated business-centric deep-dive in the [Case Study](file:///e://docs/case_study.md) to understand the business challenges, solutions, and engineering results of this platform.
+> **Recruiter & Engineering Managers**: Check out my dedicated business-centric deep-dive in the [Case Study](file:///e://docs/case_study.md) to understand the business challenges, solutions, and engineering results of this platform.
 
 ---
 
